@@ -4,12 +4,19 @@ Contents:
   - [Way A: As Python script (with Python)](#as-script)
   - [Way B: As Executable file (without Python)](#as-exe)
   - [Options. A quick explanation of how they work](#Options)
-    - [--help](#help-option)
-    - [--episode](#episode-option)
-    - [--onlyvideo](#onlyvideo-option)
-    - [--folder](#folder-option)
-    - [--startdate](#startdate-option)
-    - [--enddate](#enddate-option)
+    - [--help](#--help)
+    - [--episode](#--episode)
+    - [--onlyvideo](#--onlyvideo)
+    - [--folder](#--folder)
+    - [--startdate](#--startdate)
+    - [--enddate](#--enddate)
+    - [--last](#--last)
+    - [--withoutanymedia](#--withoutanymedia)
+    - [--verbose](#--verbose)
+    - [--quiet](#--quiet)
+    - [--version](#--version)
+    - [--savejson](#--savejson)
+    - [--withaddons](#--withaddons)
 
 # Using LEP-downloader
 
@@ -57,14 +64,14 @@ On macOS and on Ubuntu don't forget to type `./` before the file name, i.e. `./L
 If you execute as python script do not forget to specify the file extension and interpreter (when it's needed): `python3 LEP-downloader.py`  
 All of the following arguments (options) will work for python script as well.
 
-### <a id="help-option"></a>--help
+### --help
 
 Short version is: `-h`  
 For what: To display help message with all options and exit (stop execution)
 
     LEP-downloader -h
 
-### <a id="episode-option"></a>--episode
+### --episode
 
 Short version is: `-ep`  
 For what: To specify episode number (or range of episodes) for downloading
@@ -99,7 +106,7 @@ To download from one episode to the last episode, execute:
 
 **Note:** Unnumbered episodes will NOT be downloaded in this case.
 
-### <a id="withpdf-option"></a>--withpdf
+### --withpdf
 
 Short version is: `-pdf`  
 For what: To download PDF files of exported webpages together with audio or video files. In case you don't want to open the episode's web page every time to find transcript or vocabulary.
@@ -115,7 +122,7 @@ You can combine this argument with others:
     LEP-downloader -ep 333 -pdf
     LEP-downloader --withpdf -ep 300-332
 
-### <a id="onlyvideo-option"></a>--onlyvideo
+### --onlyvideo
 
 Short version is: `-vi`  
 For what: To download only video files from video episodes. If you prefer to watch videos rather than just listen to their audio tracks.
@@ -132,7 +139,7 @@ To download all video episodes with its pdf:
 
     LEP-downloader -vi -pdf
 
-### <a id="folder-option"></a>--folder
+### --folder
 
 Short version is: `-to`  
 For what: To specify a path to custom download folder. If you do not want to download to the same folder where the executable file (or .py script) is located use this option. 
@@ -159,7 +166,7 @@ then all video files will be located in "video" folder (inside "LEP" inside "Dow
 
 **Note:** If you have not permission to create specified folder then execution will stop.
 
-### <a id="startdate-option"></a>--startdate
+### --startdate
 
 Short version is: `-d1`  
 For what: To specify a start date for date range filtering. Format "YYYY-MM-DD".
@@ -168,7 +175,7 @@ If you want to download episodes starting from a certain day to present day use 
 
     LEP-downloader -d1 2017-07-07
 
-### <a id="enddate-option"></a>--enddate
+### --enddate
 
 Short version is: `-d2`  
 For what: To specify an end date for date range filtering. Format "YYYY-MM-DD".
@@ -186,3 +193,62 @@ will download all episodes for 2010.
 **Note:** Unnumbered episodes are also downloaded when we use filtering by date
 
 > **Known issue:** There is the minor bug ([Issue #3](https://github.com/hotenov/LEP-downloader/issues/3)) with info message when we use date arguments.
+
+### --last
+
+For what: To download only the last episode. Even if you specify the `-ep` or `-d1` , `-d2` options - they will be ignored.
+
+    LEP-downloader --last
+
+### --withoutanymedia
+
+Short version is: `-text`  
+For what: To display names list of the posts which have no any media files (only TEXT) for selected episode(s). Several episodes initially contain only text, in other - media files are no longer available.  
+When used along with `--withpdf` script downloads pdf files for these posts.
+
+    LEP-downloader -text
+
+To download PDF files for these episodes:
+
+    LEP-downloader -text -pdf
+
+### --verbose
+
+Short version is: `-v`  
+For what: To activate verbose mode for displaying more information during execution. 
+
+    LEP-downloader -v
+
+### --quiet
+
+Short version is: `-q`  
+For what: To activate quiet mode. There is no question whether to download files or not. Immediately download them. This question has been added in case of an incidental execution.
+
+    LEP-downloader -q
+
+
+### --version
+
+Short version is: `-V`  
+For what: To print script version and stop execution (exit). Note that this is a capital letter `-V`, do not confuse with short version of `--verbose`
+
+    LEP-downloader -V
+
+This option overrides all others (as `--help`), i.e. whatever arguments you specify, the program will still display only the version.
+
+### --savejson
+
+Short version is: `-sj`  
+For what: To save database to file "lep-db.json" in the same folder where the media files are downloaded.
+
+If you want to download only result json file, you should specify any numbered episode. The JSON will load before the question of downloading files, for example.
+
+    LEP-downloader -ep 128 -sj
+
+### --withaddons
+
+For what: To download all additional files, which given by Luke on the webpage (and if they added by script author) for selected episode(s).
+
+> There are not many such files now, but I will try to add more in the future. You can check this option for episode #83 (How to Swear in British English) and come back later.
+
+    LEP-downloader -ep 83 --withaddons
