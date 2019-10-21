@@ -1,4 +1,8 @@
-Python script to download all the Luke's English Podcasts from https://teacherluke.co.uk/archive-of-episodes-1-149/.
+> ## This is an archive README file for an outdated version of the script. I highly recommend you the [new version](https://cutt.ly/LEP-downlaoder) of this script.
+> ## It works much better and downloads really all available episodes.
+
+
+Python script (the first version) to download *almost all* the Luke's English Podcasts from https://teacherluke.co.uk/archive-of-episodes-1-149/.
 
  The script doesn't download podcast if the file already exists in the directory. So you can stop and resume downloading when needed.
 
