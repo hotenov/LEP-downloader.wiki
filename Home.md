@@ -26,7 +26,7 @@ Installing Python is no different than installing other apps for your OS. Go to 
 
 >*Please let me know if you need additional guide (with screenshots) for installing Python for certain OS. I'll try to write such guide or help you individually.*
 
-When Python is installed you can execute script in command line (see Usage in readme file)
+When Python is installed you can execute script in command line (see [Usage](https://github.com/hotenov/LEP-downloader#description) in the Readme file)
 
 
 ### <a id="as-exe"></a>b. As Executable file (without Python)
@@ -54,6 +54,8 @@ for Windows users: open command line (cmd) and the same steps (commands) will lo
 
     cd %USERPROFILE%/Downloads
     LEP-downloader
+
+> Do not know how to open the terminal? [This page](https://github.com/hotenov/LEP-downloader/wiki/How-to-open-Terminal-(or-Command-Prompt)) should help you.
 
 I think few people will run the program (script) to download all the audio files. Therefore, several options (arguments) have been added with which you can download only certain episodes. Let's look at them.
 
