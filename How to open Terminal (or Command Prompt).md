@@ -6,7 +6,7 @@
 
 # How to open Terminal on macOS
 
-## First way
+### First way
 
 1. In the **Finder** menu click `Go`, then `Utilities`
 
@@ -20,23 +20,23 @@
 
 ![how-to-open-terminal-on-macos-pic-04](https://hotenov.com/images/manuals/how-to-open-terminal-on-macos-pic-04.png "How to open Terminal on macOS via Finder")
 
-## Second way
+### Second way
 
 1. Click on Spotlight icon and start type *Terminal* in the "Spotlight Search" textbox
 
 ![how-to-open-terminal-on-macos-pic-03](https://hotenov.com/images/manuals/how-to-open-terminal-on-macos-pic-03.png "How to open Terminal on macOS via Spotlight")
 
-2. In the search results, double-click on Terminal icon
+2. In the search results, double-click on **Terminal** icon
 
 # How to open Terminal on Ubuntu
 
-## First way
+### First way
 
 Press `Ctrl`+`Alt`+`T`
 
 ![how-to-open-terminal-on-ubuntu-pic-03](https://hotenov.com/images/manuals/how-to-open-terminal-on-ubuntu-pic-03.png "How to open Terminal on Ubuntu pressing Ctrl+Alt+T")
 
-## Second way
+### Second way
 
 1. Right-click on desktop
 
@@ -44,7 +44,7 @@ Press `Ctrl`+`Alt`+`T`
 
 2. Click on "Open Terminal" in the context menu
 
-## Third way
+### Third way
 
 1. Click on "Show Applications" icon, then type *Terminal* in the search text box
 
@@ -54,7 +54,7 @@ Press `Ctrl`+`Alt`+`T`
 
 # How to open Command Prompt on Windows
 
-## First way
+### First way
 
 1. Press `Win`+`R` and type *cmd*
 
@@ -64,7 +64,7 @@ Press `Ctrl`+`Alt`+`T`
 
 ![how-to-open-terminal-on-windows-pic-03](https://hotenov.com/images/manuals/how-to-open-terminal-on-windows-pic-03.png "How to open Command Prompt on Windows")
 
-## Second way
+### Second way
 
 1. Press `Win`+`S` and type *cmd*
 
