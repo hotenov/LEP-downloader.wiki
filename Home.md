@@ -1,6 +1,6 @@
-Contents:
+# Contents
 
-- [Using LEP-downloader](#)
+- [How to use LEP-downloader](#how-to-use-lep-downloader)
   - [Way A: As Python script (with Python)](#as-script)
   - [Way B: As Executable file (without Python)](#as-exe)
   - [Options. A quick explanation of how they work](#Options)
@@ -18,7 +18,7 @@ Contents:
     - [--savejson](#--savejson)
     - [--withaddons](#--withaddons)
 
-# Using LEP-downloader
+## How to use LEP-downloader
 
 ### <a id="as-script"></a> a. As Python script (with Python)
 
@@ -27,7 +27,6 @@ Installing Python is no different than installing other apps for your OS. Go to 
 >*Please let me know if you need additional guide (with screenshots) for installing Python for certain OS. I'll try to write such guide or help you individually.*
 
 When Python is installed you can execute script in command line (see [Usage](https://github.com/hotenov/LEP-downloader#description) in the Readme file)
-
 
 ### <a id="as-exe"></a>b. As Executable file (without Python)
 
@@ -41,9 +40,11 @@ I pre-bundled such files via [PyInstaller](https://www.pyinstaller.org/) for mos
 | Ubuntu (64 bit) | LEP-downloader | [Download](https://github.com/hotenov/LEP-downloader/raw/master/dist/2.0.5/ubuntu-64bit/LEP-downloader) |  
 | Windows x86 (32 bit) | LEP-downloader.exe | [Download](https://github.com/hotenov/LEP-downloader/raw/master/dist/2.0.5/windows-32bit/LEP-downloader.exe) |
 
-After downloading:  
+After downloading:
+
 1. (on macOS and Ubuntu) Set permission for this file with command: `chmod a+rx ~/Downloads/LEP-downloader`  
 2. (you can) Run this file by double clicking on it (on Windows and on macOS). This is equivalent to executing it in command line (Terminal) without arguments (i.e. all audio files). *On Ubuntu such an easy way does not work, see below how to run it in Terminal*
+
 >Pay attention: Your OS may find this file unsafe during the first run of it. For example on Windows 10 the window of Windows Defender SmartScreen warns you about this. If you trust a developer, click 'More info' link and then click 'Run anyway' button.  
 On other platforms, OS may request permission to change the folder, or also to first run the file. Do it carefully.
 
@@ -144,7 +145,7 @@ To download all video episodes with its pdf:
 ### --folder
 
 Short version is: `-to`  
-For what: To specify a path to custom download folder. If you do not want to download to the same folder where the executable file (or .py script) is located use this option. 
+For what: To specify a path to custom download folder. If you do not want to download to the same folder where the executable file (or .py script) is located use this option.
 
 To download files to the certain folder **on Windows**:
 
@@ -153,7 +154,6 @@ To download files to the certain folder **on Windows**:
 or if path contains whitespace(s) wrap it in quotes `" "`:
 
     LEP-downloader -to "D:\path\to\folder with whitespace"
-
 
 for **macOS** ans **Ubuntu** users:
 
@@ -217,7 +217,7 @@ To download PDF files for these episodes:
 ### --verbose
 
 Short version is: `-v`  
-For what: To activate verbose mode for displaying more information during execution. 
+For what: To activate verbose mode for displaying more information during execution.
 
     LEP-downloader -v
 
@@ -227,7 +227,6 @@ Short version is: `-q`
 For what: To activate quiet mode. There is no question whether to download files or not. Immediately download them. This question has been added in case of an incidental execution.
 
     LEP-downloader -q
-
 
 ### --version
 
@@ -249,8 +248,9 @@ If you want to download only result json file, you should specify any numbered e
 
 ### --withaddons
 
-For what: To download all additional files, which given by Luke on the webpage (and if they added by script author) for selected episode(s).
+For what: To download all additional files, which given by Luke on the webpage (mostly video files) for selected episode(s).  
+*Sometimes the app developer may not add them =).*
 
-> There are not many such files now, but I will try to add more in the future. You can check this option for episode #83 (How to Swear in British English) and come back later.
+> You can check this option for episode #83 (How to Swear in British English)
 
     LEP-downloader -ep 83 --withaddons
